@@ -2615,3 +2615,265 @@ footer {
 @media (max-width: 768px) {
     .buildout-options { grid-template-columns: 1fr; }
 }
+
+/* ═══════════════════════════════════════════════
+   LIGHT THEME (Dec 2026)
+   Off-white page, black type, gold accents.
+   Overrides the original black/gold rules above.
+   The homepage video hero stays dark.
+   ═══════════════════════════════════════════════ */
+
+:root {
+    --paper: #F5F3EF;
+    --ink: #0A0A0A;
+    --body-text: #333333;
+    --muted-text: #5A5A5A;
+    --gold-ink: #9A7B16;
+    --hairline: rgba(0, 0, 0, 0.09);
+}
+
+html { scrollbar-color: var(--gold) var(--paper); }
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+a { color: var(--gold-ink); }
+a:hover { color: var(--ink); }
+
+.loader { background: var(--paper); }
+.loader-text { color: var(--gold-ink); }
+
+/* Navigation */
+nav.scrolled {
+    background: rgba(245, 243, 239, 0.92);
+    border-bottom: 1px solid var(--hairline);
+}
+
+.nav-links a,
+.nav-dropdown-toggle,
+.nav-socials a { color: var(--ink); }
+
+.nav-links a:hover,
+.nav-socials a:hover,
+.nav-dropdown:hover .nav-dropdown-toggle,
+.nav-dropdown.open .nav-dropdown-toggle,
+.nav-dropdown-toggle:focus-visible { color: var(--gold-ink); }
+
+.nav-menu-btn span { background: var(--ink); }
+
+.nav-submenu::before {
+    background: rgba(245, 243, 239, 0.98);
+    border: 1px solid var(--hairline);
+    box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.25);
+}
+
+/* Over the dark homepage video, before scrolling, the bar stays gold */
+body:has(.hero) nav:not(.scrolled) .nav-links > li > a,
+body:has(.hero) nav:not(.scrolled) .nav-dropdown-toggle,
+body:has(.hero) nav:not(.scrolled) .nav-socials a { color: var(--gold); }
+body:has(.hero) nav:not(.scrolled) .nav-links > li > a:hover,
+body:has(.hero) nav:not(.scrolled) .nav-dropdown:hover .nav-dropdown-toggle { color: var(--gold-light); }
+body:has(.hero) nav:not(.scrolled) .nav-menu-btn span { background: var(--gold); }
+body:has(.mobile-menu.active) nav .nav-menu-btn span { background: var(--ink); }
+
+.mobile-menu { background: var(--paper); }
+.mobile-menu a { color: var(--ink); }
+.mobile-menu a:hover { color: var(--gold-ink); }
+.mobile-group-label { color: var(--gold-ink); opacity: 1; }
+
+/* Shared type */
+.section-label { color: var(--gold-ink); }
+.section-title { color: var(--ink); }
+.section-title .gold, .contact-title .gold { color: var(--gold); }
+.section-text { color: var(--body-text); }
+.arrow-link { color: var(--gold-ink); }
+.arrow-link:hover { color: var(--ink); }
+
+/* Homepage bands */
+.intro-block {
+    background: var(--paper);
+    border-top: 1px solid var(--hairline);
+}
+.intro-text { color: var(--ink); }
+
+.torch-atl-teaser,
+.advisory-band {
+    background: var(--white);
+    border-top: 1px solid var(--hairline);
+}
+.teaser-headline { color: var(--ink); }
+.teaser-text { color: var(--body-text); }
+
+.closing-strip {
+    background: var(--paper);
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+}
+.closing-text { color: var(--ink); }
+
+.featured-artists,
+.artists-section,
+.careers-section { background: var(--paper); }
+.featured-artists .section-label,
+.artists-section .section-label,
+.careers-section .section-label,
+.sync-section .section-label,
+.faqs-section .section-label,
+.faq-category-title,
+.faq-toggle,
+.faq-answer a,
+.career-type,
+.careers-note a,
+.artist-link,
+.career-apply,
+.featured-link .arrow-link,
+.roster-bottom .arrow-link { color: var(--gold-ink); }
+.artist-strip-card,
+.career-card { background: var(--white); }
+
+/* About, Advisory, Artist Services */
+.about-page,
+.torch-atl-page { background: var(--paper); }
+
+.advisory-tagline { color: var(--gold-ink); }
+.advisory-cta { border-top: 1px solid var(--hairline); }
+.advisory-cta-note { color: var(--muted-text); }
+
+.about-section-heading {
+    color: var(--ink);
+    border-top: 1px solid var(--hairline);
+}
+
+.about-page .wwd-text,
+.about-page .about-copy .section-text,
+.about-intro-grid .about-copy .section-text,
+.about-intro-grid .about-copy .section-text:first-child { color: var(--body-text); }
+.about-intro-grid .about-copy .section-text:nth-child(2) { color: var(--ink); }
+.about-intro-grid .about-copy .section-text:last-child {
+    color: var(--gold-ink);
+    border-top: 1px solid var(--hairline);
+}
+.about-page .about-copy .section-text strong { color: var(--ink); }
+
+.founder-photo-frame {
+    background: #E9E6E0;
+    border: 1px solid var(--hairline);
+    box-shadow: 0 30px 60px -36px rgba(0, 0, 0, 0.35);
+}
+.founder-photo-caption { color: var(--gold-ink); }
+
+.wwd-title { color: var(--ink); }
+.wwd-text { color: var(--body-text); }
+.founder-note { border-top: 1px solid var(--hairline); }
+.founder-quote { color: var(--ink); }
+.founder-cite { color: var(--gold-ink); }
+
+.consult-page .wwd-text a,
+.confirm-page .advisory-cta-note a,
+.consult-pricing .advisory-cta-note a { color: var(--gold-ink); }
+
+.consult-step { border-top: 1px solid var(--hairline); }
+.consult-step-num { color: var(--gold-ink); }
+.consult-pricing,
+.inquiry-done { border: 1px solid rgba(154, 123, 22, 0.35); }
+.consult-price { color: var(--ink); }
+.consult-price-note { color: var(--muted-text); }
+
+.consult-faq .faq-item { border-bottom: 1px solid var(--hairline); }
+.consult-faq .faq-question { color: var(--ink); }
+.consult-faq .faq-toggle,
+.consult-faq .faq-answer a { color: var(--gold-ink); }
+.consult-faq .faq-answer p { color: #444; }
+
+/* Forms */
+.confirm-row label {
+    color: var(--gold-ink);
+    opacity: 1;
+}
+.confirm-row input,
+.confirm-row textarea,
+.confirm-row select {
+    background-color: var(--white);
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    color: var(--ink);
+}
+.confirm-row input:focus,
+.confirm-row textarea:focus,
+.confirm-row select:focus { border-color: var(--gold); }
+.confirm-row input::placeholder,
+.confirm-row textarea::placeholder { color: #999; }
+.inquiry-lede { color: var(--body-text); }
+.inquiry-status { color: var(--gold-ink); }
+
+/* Music */
+.music { background: var(--paper); }
+.music-cover {
+    background: #E9E6E0;
+    border: 1px solid var(--hairline);
+}
+.music-cover-placeholder { background: linear-gradient(135deg, #ECE9E3 0%, #DDD9D1 100%); }
+.music-title,
+.releases-subhead,
+.embed-heading { color: var(--ink); }
+.music-artist,
+.releases-empty,
+.embed-sub { color: var(--muted-text); }
+.embed-box {
+    background: var(--white);
+    border: 1px solid var(--hairline);
+}
+.embed-box:hover { border-color: rgba(212, 175, 55, 0.5); }
+.embed-box span { color: var(--gold-ink); }
+
+/* Torch ATL */
+.torch-atl-amenities { border-top: 1px solid var(--hairline); }
+.amenities-heading,
+.positioning-text { color: var(--ink); }
+.amenities-list li { color: var(--body-text); }
+.positioning-strip {
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+}
+
+/* Contact */
+.contact { background: var(--paper); }
+.contact-title { color: var(--ink); }
+.contact-email-label { color: var(--gold-ink); }
+.contact-category a { color: var(--ink); }
+.contact-category a:hover { color: var(--gold-ink); }
+.social-icon {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    color: var(--ink);
+}
+
+.contact-btn {
+    background: var(--gold);
+    border: 1px solid var(--gold);
+    color: var(--ink);
+}
+.contact-btn:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--gold);
+}
+
+/* Footer */
+footer {
+    background: var(--paper);
+    border-top: 1px solid var(--hairline);
+}
+.footer-col-title { color: var(--gold-ink); }
+.footer-col a { color: var(--body-text); }
+.footer-col a:hover { color: var(--ink); }
+.footer-bottom { border-top: 1px solid var(--hairline); }
+.footer-copy { color: var(--muted-text); }
+.footer-socials a {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    color: var(--ink);
+}
+.footer-socials a:hover {
+    border-color: var(--gold-ink);
+    color: var(--gold-ink);
+}
