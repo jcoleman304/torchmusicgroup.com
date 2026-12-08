@@ -33,8 +33,13 @@
         <li><a href="about.html">About</a></li>
         <li><a href="roster.html">Roster</a></li>
         <li><a href="music.html">Music</a></li>
-        <li><a href="catalog-advisory.html">Catalog Advisory</a></li>
-        <li><a href="artist-services.html">Consulting</a></li>
+        <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Advisory</button>
+            <ul class="nav-submenu">
+                <li><a href="catalog-advisory.html">Catalog Advisory</a></li>
+                <li><a href="artist-services.html">Artist Consulting</a></li>
+            </ul>
+        </li>
         <li><a href="https://torchatl.com" target="_blank" rel="noopener">Torch ATL</a></li>
         <li><a href="careers.html">Careers</a></li>
         <li><a href="faqs.html">FAQs</a></li>
@@ -57,8 +62,11 @@
     <a href="about.html" onclick="closeMobile()">About</a>
     <a href="roster.html" onclick="closeMobile()">Roster</a>
     <a href="music.html" onclick="closeMobile()">Music</a>
-    <a href="catalog-advisory.html" onclick="closeMobile()">Catalog Advisory</a>
-    <a href="artist-services.html" onclick="closeMobile()">Consulting</a>
+    <div class="mobile-group">
+        <span class="mobile-group-label">Advisory</span>
+        <a href="catalog-advisory.html" onclick="closeMobile()">Catalog Advisory</a>
+        <a href="artist-services.html" onclick="closeMobile()">Artist Consulting</a>
+    </div>
     <a href="https://torchatl.com" target="_blank" rel="noopener">Torch ATL</a>
     <a href="careers.html" onclick="closeMobile()">Careers</a>
     <a href="faqs.html" onclick="closeMobile()">FAQs</a>
@@ -92,7 +100,7 @@
     <div class="advisory-band-inner">
         <div class="section-label reveal">Artist Services</div>
         <h2 class="teaser-headline reveal reveal-delay-1">The Artist Audit and the Artist Infrastructure Buildout.</h2>
-        <p class="teaser-text reveal reveal-delay-2">Private services for independent artists, songwriters and producers, led by our founder after nine years at Atlantic Records. A $500 Audit for the evaluation and strategy, and a $3,500 Buildout, with a payment plan available, to put the right team and resources in place.</p>
+        <p class="teaser-text reveal reveal-delay-2">Private services for independent artists, songwriters and producers, led by our founder after nine years at Atlantic Records. An Audit for the evaluation and strategy, and a Buildout to put the right team and resources in place. Offered by inquiry.</p>
         <a href="artist-services.html" class="arrow-link reveal reveal-delay-3">Explore Artist Services &rarr;</a>
     </div>
 </section>

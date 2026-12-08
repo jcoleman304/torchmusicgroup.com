@@ -33,8 +33,13 @@
         <li><a href="about.html">About</a></li>
         <li><a href="roster.html">Roster</a></li>
         <li><a href="music.html">Music</a></li>
-        <li><a href="catalog-advisory.html">Catalog Advisory</a></li>
-        <li><a href="artist-services.html">Consulting</a></li>
+        <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Advisory</button>
+            <ul class="nav-submenu">
+                <li><a href="catalog-advisory.html">Catalog Advisory</a></li>
+                <li><a href="artist-services.html">Artist Consulting</a></li>
+            </ul>
+        </li>
         <li><a href="https://torchatl.com" target="_blank" rel="noopener">Torch ATL</a></li>
         <li><a href="careers.html">Careers</a></li>
         <li><a href="faqs.html">FAQs</a></li>
@@ -57,8 +62,11 @@
     <a href="about.html" onclick="closeMobile()">About</a>
     <a href="roster.html" onclick="closeMobile()">Roster</a>
     <a href="music.html" onclick="closeMobile()">Music</a>
-    <a href="catalog-advisory.html" onclick="closeMobile()">Catalog Advisory</a>
-    <a href="artist-services.html" onclick="closeMobile()">Consulting</a>
+    <div class="mobile-group">
+        <span class="mobile-group-label">Advisory</span>
+        <a href="catalog-advisory.html" onclick="closeMobile()">Catalog Advisory</a>
+        <a href="artist-services.html" onclick="closeMobile()">Artist Consulting</a>
+    </div>
     <a href="https://torchatl.com" target="_blank" rel="noopener">Torch ATL</a>
     <a href="careers.html" onclick="closeMobile()">Careers</a>
     <a href="faqs.html" onclick="closeMobile()">FAQs</a>
@@ -163,7 +171,7 @@
                         <span class="faq-toggle">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p>Yes. The $500 Artist Audit is a private 60-minute video session for independent artists, songwriters and producers covering your music, your goals, your current strategy and your next steps. The $3,500 Artist Infrastructure Buildout adds hands-on help assembling the right team and building the strategy to move forward. See <a href="artist-services.html">Artist Services</a> to book.</p>
+                        <p>Yes. The Artist Audit is a private session for independent artists, songwriters and producers covering your music, your goals, your current strategy and your next steps. The Artist Infrastructure Buildout adds hands-on help assembling the right team and building the strategy to move forward. Both are offered by inquiry: see <a href="artist-services.html">Artist Services</a> to submit one.</p>
                     </div>
                 </div>
                 <div class="faq-item">

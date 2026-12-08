@@ -192,6 +192,86 @@ nav.scrolled .nav-logo {
     width: 100%;
 }
 
+/* Nav dropdown (Advisory) */
+
+.nav-dropdown {
+    position: relative;
+}
+
+.nav-dropdown-toggle {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease;
+}
+
+.nav-dropdown-toggle::after {
+    content: '';
+    width: 5px;
+    height: 5px;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.3s ease;
+}
+
+.nav-dropdown:hover .nav-dropdown-toggle,
+.nav-dropdown.open .nav-dropdown-toggle,
+.nav-dropdown-toggle:focus-visible {
+    color: var(--gold-light);
+}
+
+.nav-dropdown:hover .nav-dropdown-toggle::after,
+.nav-dropdown.open .nav-dropdown-toggle::after {
+    transform: translateY(1px) rotate(225deg);
+}
+
+.nav-submenu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, 6px);
+    margin: 0;
+    padding: 30px 28px 22px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+}
+
+.nav-submenu::before {
+    content: '';
+    position: absolute;
+    inset: 14px 0 0 0;
+    background: rgba(0, 0, 0, 0.92);
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    z-index: -1;
+}
+
+.nav-dropdown:hover .nav-submenu,
+.nav-dropdown:focus-within .nav-submenu,
+.nav-dropdown.open .nav-submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
 .nav-menu-btn {
     display: none;
     flex-direction: column;
@@ -242,6 +322,27 @@ nav.scrolled .nav-logo {
 
 .mobile-menu a:hover {
     color: var(--gold-light);
+}
+
+.mobile-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.mobile-group-label {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    opacity: 0.6;
+}
+
+.mobile-menu .mobile-group a {
+    font-size: 24px;
 }
 
 /* ── Hero ── */
@@ -2018,7 +2119,7 @@ footer {
 
 @media (max-width: 1180px) {
     .nav-links { gap: 22px; }
-    .nav-links a { letter-spacing: 2px; }
+    .nav-links a, .nav-dropdown-toggle { letter-spacing: 2px; }
 }
 
 @media (max-width: 920px) {
@@ -2055,6 +2156,7 @@ footer {
     .hero-logo-main { width: 180px; }
     .mobile-menu { gap: 26px; }
     .mobile-menu a { font-size: 28px; }
+    .mobile-menu .mobile-group a { font-size: 22px; }
     .music-grid { grid-template-columns: 1fr; }
 }
 
@@ -2277,6 +2379,80 @@ footer {
 
 .consult-founder .founder-bio .section-text:last-child {
     margin-bottom: 0;
+}
+
+/* ── Artist Services: inquiry form ── */
+
+.inquiry-wrap {
+    margin-top: 96px;
+    scroll-margin-top: 110px;
+}
+
+.inquiry-heading,
+.inquiry-lede {
+    text-align: center;
+}
+
+.inquiry-lede {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    font-family: var(--sans);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.confirm-row select {
+    width: 100%;
+    background: var(--grey-dark);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 0;
+    color: var(--white);
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 300;
+    padding: 14px 16px;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: linear-gradient(45deg, transparent 50%, var(--gold) 50%), linear-gradient(135deg, var(--gold) 50%, transparent 50%);
+    background-position: calc(100% - 22px) 50%, calc(100% - 16px) 50%;
+    background-size: 6px 6px, 6px 6px;
+    background-repeat: no-repeat;
+    transition: border-color 0.3s ease;
+}
+
+.confirm-row select:focus {
+    border-color: var(--gold);
+}
+
+.inquiry-hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.inquiry-status:empty {
+    display: none;
+}
+
+.inquiry-status {
+    color: var(--gold-light);
+}
+
+.inquiry-done {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 40px 32px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    text-align: center;
+}
+
+.inquiry-done[hidden] {
+    display: none;
 }
 
 /* ── Artist Services: two tiers ── */
