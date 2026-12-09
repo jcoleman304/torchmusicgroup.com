@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALL ACCESS: The Kickback featuring RNB.FOEMOB · Sunday, December 13 · Atlanta</title>
+<meta name="description" content="Kick it with RNB.FOEMOB. Live set, listening session, live Q&A, games, food, and photos. Sunday, December 13 at a private location in Atlanta. Only 40 passes.">
+<meta property="og:title" content="ALL ACCESS: The Kickback featuring RNB.FOEMOB">
+<meta property="og:description" content="Sunday, December 13 · Atlanta, GA · Private location · Only 40 passes.">
+<meta property="og:image" content="https://torchmusicgroup.com/all-access/all-access-pass-v2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --red:#D9211C; --red-deep:#B81914; --cream:#EFE6D3; --cream-2:#E6DBC4;
+    --ink:#15120F; --ink-soft:#4A433B;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--ink);
+    color:var(--ink);
+    font-family:"Archivo",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    font-weight:500; line-height:1.5;
+    padding:14px;
+  }
+  .pass{
+    max-width:1120px; margin:0 auto;
+    background:var(--red);
+    border-radius:26px;
+    padding:14px;
+  }
+  .card{
+    background:var(--cream);
+    border-radius:16px;
+    overflow:hidden;
+  }
+  .display{font-family:"Anton","Archivo",Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+
+  /* hero */
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;padding:44px;align-items:center}
+  .flyer{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 34px rgba(21,18,15,.28)}
+  .tag{display:inline-block;border:3px solid var(--ink);padding:5px 12px 3px;font-size:24px}
+  .feat{margin-top:14px;font-size:22px}
+  h1{color:var(--red);font-size:clamp(84px,13vw,168px);margin:18px 0 6px -3px}
+  .lede{font-size:19px;color:var(--ink);max-width:34em;margin-top:14px}
+  .facts{display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);margin:26px 0}
+  .facts div{padding:14px 0}
+  .facts div + div{border-left:3px solid var(--ink);padding-left:20px}
+  .facts .k{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+  .facts .v{font-size:27px;margin-top:4px}
+  .facts .v.red{color:var(--red)}
+  .buy{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    background:var(--red);color:var(--cream);text-decoration:none;
+    border-radius:12px;padding:18px 24px;
+    transition:background .15s ease, transform .15s ease;
+  }
+  .buy:hover{background:var(--red-deep)}
+  .buy:active{transform:translateY(1px)}
+  .buy:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+  .buy .label{font-size:30px}
+  .buy .price{font-size:30px;white-space:nowrap}
+  .fine{font-size:14.5px;color:var(--ink-soft);margin-top:12px}
+
+  /* sections */
+  section{padding:44px;border-top:3px solid var(--ink)}
+  h2{font-size:44px;margin-bottom:22px}
+  .gets{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .gets li{background:var(--cream-2);border-radius:12px;padding:18px 18px 16px}
+  .gets .n{font-size:26px;color:var(--red)}
+  .gets p{font-size:16px;color:var(--ink-soft);margin-top:4px}
+  .shot{padding:0}
+  .shot img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 58%}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  .about p{font-size:18px}
+  .steps{list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:54px 1fr;gap:6px;padding:14px 0;border-bottom:2px solid rgba(21,18,15,.18);font-size:18px}
+  .steps li:last-child{border-bottom:0}
+  .steps li::before{content:counter(s,decimal-leading-zero);font-family:"Anton",Impact,sans-serif;font-size:26px;color:var(--red);line-height:1.1}
+  .steps b{font-weight:800}
+  .closer{background:var(--red);color:var(--cream);text-align:center;border-top:0}
+  .closer h2{font-size:clamp(48px,8vw,96px);margin-bottom:8px}
+  .closer p{font-size:18px;margin-bottom:22px}
+  .closer .buy{background:var(--cream);color:var(--ink);display:inline-flex;gap:28px}
+  .closer .buy:hover{background:#fff}
+  .closer .buy:focus-visible{outline-color:var(--cream)}
+  footer{color:#9c9388;text-align:center;font-size:13px;padding:18px 10px 6px;letter-spacing:.04em}
+
+  /* mobile sticky bar */
+  .bar{display:none}
+
+  @media (max-width:860px){
+    body{padding:8px;padding-bottom:92px}
+    .pass{border-radius:20px;padding:9px}
+    .card{border-radius:12px}
+    .hero{grid-template-columns:1fr;gap:26px;padding:22px}
+    .flyer{max-width:440px;margin:0 auto}
+    section{padding:30px 22px}
+    h2{font-size:36px}
+    .gets{grid-template-columns:1fr 1fr}
+    .about{grid-template-columns:1fr;gap:26px}
+    .shot{padding:0}
+    .shot img{aspect-ratio:4/3}
+    .facts .v{font-size:22px}
+    .buy .label,.buy .price{font-size:25px}
+    .bar{
+      display:block;position:fixed;left:0;right:0;bottom:0;z-index:10;
+      background:var(--ink);padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+      box-shadow:0 -8px 24px rgba(0,0,0,.35);
+    }
+    .bar .buy{padding:14px 18px}
+  }
+  @media (max-width:420px){ .gets{grid-template-columns:1fr} }
+  @media (prefers-reduced-motion:reduce){ .buy{transition:none} }
+</style>
+</head>
+<body>
+
+<!--
+  TICKET LINK: every button on this page uses the one address below.
+  Replace it with the Square payment link when it exists.
+-->
+<script>const TICKET_LINK = "https://square.link/u/h5uh7gJl";</script>
+
+<div class="pass">
+  <main class="card">
+
+    <div class="hero">
+      <img class="flyer" src="all-access-pass-v2.jpg" width="1122" height="1402"
+           alt="ALL ACCESS: The Kickback, featuring RNB.FOEMOB. Food, listening session, live Q&A, photos. Sunday, December 13, Atlanta, GA. Private location.">
+      <div>
+        <span class="tag display">The Kickback</span>
+        <p class="feat display">Featuring RNB.FOEMOB</p>
+        <h1 class="display">All<br>Access</h1>
+        <p class="lede">Come kick it with Foe. Play games, grab some food, and catch a live set, a listening session, a live Q&amp;A, and photos with Foe.</p>
+
+        <div class="facts">
+          <div><p class="k">When</p><p class="v display">Sunday, Dec 13<br>4 PM to 8 PM</p></div>
+          <div><p class="k">Where</p><p class="v display">Atlanta, GA<br><span class="red">Private location</span></p></div>
+        </div>
+
+        <a class="buy" data-buy href="#">
+          <span class="label display">Get your pass</span>
+          <span class="price display">$150</span>
+        </a>
+        <p class="fine">Only 40 passes. The address is emailed to pass holders before the event.</p>
+      </div>
+    </div>
+
+    <section>
+      <h2 class="display">What your pass gets you</h2>
+      <ul class="gets">
+        <li><p class="n display">Live set</p><p>Foe performs in the room, a few feet from you.</p></li>
+        <li><p class="n display">Listening session</p><p>Listen to records together.</p></li>
+        <li><p class="n display">Live Q&amp;A</p><p>Ask Foe your questions and hear the stories behind the songs.</p></li>
+        <li><p class="n display">Games</p><p>Play games with Foe and the room.</p></li>
+        <li><p class="n display">Food</p><p>Grab a plate. Food is included.</p></li>
+        <li><p class="n display">Photos</p><p>Get your photo with Foe.</p></li>
+      </ul>
+    </section>
+
+    <section class="shot">
+      <img src="all-access-signing.jpg" width="1168" height="1014" loading="lazy"
+           alt="RNB.FOEMOB signing a fan's bag with a marker.">
+    </section>
+
+    <section class="about">
+      <div>
+        <h2 class="display">What is All Access?</h2>
+        <p>ALL ACCESS is a ticketed kickback series where a small group of fans gets to spend time with an artist, play games, listen to records together, and hear the stories behind the songs.</p>
+        <p style="margin-top:14px">The first edition, ALL ACCESS: The Kickback, features RNB.FOEMOB on Sunday, December 13, at a private location in Atlanta, GA.</p>
+      </div>
+      <div>
+        <h2 class="display">How it works</h2>
+        <ol class="steps">
+          <li><span><b>Get your pass.</b> One All Access Pass is $150. There are only 40.</span></li>
+          <li><span><b>Watch your email.</b> The address is private. It goes out by email to pass holders before the event.</span></li>
+          <li><span><b>Pull up Sunday.</b> Your name is on the list at the door. Nothing ships; your receipt is your pass.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="closer">
+      <h2 class="display">40 passes. One room.</h2>
+      <p>Sunday, December 13 · 4 PM to 8 PM · Atlanta, GA</p>
+      <a class="buy" data-buy href="#">
+        <span class="label display">Get your pass</span>
+        <span class="price display">$150</span>
+      </a>
+    </section>
+
+  </main>
+  <footer>ALL ACCESS: The Kickback featuring RNB.FOEMOB</footer>
+</div>
+
+<div class="bar">
+  <a class="buy" data-buy href="#">
+    <span class="label display">Get your pass</span>
+    <span class="price display">$150</span>
+  </a>
+</div>
+
+<script>
+  document.querySelectorAll("[data-buy]").forEach(function (a) {
+    if (TICKET_LINK) { a.href = TICKET_LINK; }
+    else {
+      a.addEventListener("click", function (e) { e.preventDefault(); });
+      a.setAttribute("aria-disabled", "true");
+      a.querySelector(".label").textContent = "Tickets open soon";
+    }
+  });
+</script>
+</body>
+</html>
