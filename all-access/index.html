@@ -7,7 +7,7 @@
 <meta name="description" content="Kick it with RNB.FOEMOB. Live set, listening session, live Q&A, games, food, and photos. Sunday, December 13 at a private location in Atlanta. Only 40 passes.">
 <meta property="og:title" content="ALL ACCESS: The Kickback featuring RNB.FOEMOB">
 <meta property="og:description" content="Sunday, December 13 · Atlanta, GA · Private location · Only 40 passes.">
-<meta property="og:image" content="https://torchmusicgroup.com/all-access/all-access-pass-v2.jpg">
+<meta property="og:image" content="https://torchmusicgroup.com/all-access/all-access-pass-v3.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,8 +72,15 @@
   .gets li{background:var(--cream-2);border-radius:12px;padding:18px 18px 16px}
   .gets .n{font-size:26px;color:var(--red)}
   .gets p{font-size:16px;color:var(--ink-soft);margin-top:4px}
-  .shot{padding:0}
-  .shot img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 58%}
+  .roids{padding:54px 30px 60px;background:var(--cream-2)}
+  .roids ul{list-style:none;display:flex;justify-content:center;align-items:center}
+  .roids li{flex:0 1 290px;min-width:0;background:#fbf9f4;padding:12px 12px 46px;border-radius:3px;
+    box-shadow:0 2px 3px rgba(21,18,15,.18),0 14px 28px rgba(21,18,15,.26);margin:0 -14px;position:relative}
+  .roids li:nth-child(1){transform:rotate(-6deg) translateY(8px);z-index:1}
+  .roids li:nth-child(2){transform:rotate(3deg) translateY(-10px);z-index:2}
+  .roids li:nth-child(3){transform:rotate(-2.5deg) translateY(12px);z-index:3}
+  .roids li:nth-child(4){transform:rotate(5deg) translateY(-4px);z-index:2}
+  .roids img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:var(--ink)}
   .about{display:grid;grid-template-columns:1fr 1fr;gap:44px}
   .about p{font-size:18px}
   .steps{list-style:none;counter-reset:s}
@@ -102,8 +109,9 @@
     h2{font-size:36px}
     .gets{grid-template-columns:1fr 1fr}
     .about{grid-template-columns:1fr;gap:26px}
-    .shot{padding:0}
-    .shot img{aspect-ratio:4/3}
+    .roids{padding:34px 18px 40px}
+    .roids ul{flex-wrap:wrap;gap:0;max-width:440px;margin:0 auto}
+    .roids li{flex:0 0 52%;margin:-10px -2%;padding:8px 8px 30px}
     .facts .v{font-size:22px}
     .buy .label,.buy .price{font-size:25px}
     .bar{
@@ -129,7 +137,7 @@
   <main class="card">
 
     <div class="hero">
-      <img class="flyer" src="all-access-pass-v2.jpg" width="1122" height="1402"
+      <img class="flyer" src="all-access-pass-v3.jpg" width="1122" height="1402"
            alt="ALL ACCESS: The Kickback, featuring RNB.FOEMOB. Food, listening session, live Q&A, photos. Sunday, December 13, Atlanta, GA. Private location.">
       <div>
         <span class="tag display">The Kickback</span>
@@ -162,9 +170,13 @@
       </ul>
     </section>
 
-    <section class="shot">
-      <img src="all-access-signing.jpg" width="1168" height="1014" loading="lazy"
-           alt="RNB.FOEMOB signing a fan's bag with a marker.">
+    <section class="roids" aria-label="Photos of Foe with fans">
+      <ul>
+        <li><img src="polaroid-selfie.jpg" width="663" height="900" loading="lazy" style="object-position:50% 10%" alt="RNB.FOEMOB taking a selfie with a smiling fan."></li>
+        <li><img src="polaroid-signing.jpg" width="900" height="781" loading="lazy" style="object-position:42% 60%" alt="RNB.FOEMOB signing a fan's bag with a marker."></li>
+        <li><img src="polaroid-pose.jpg" width="900" height="811" loading="lazy" style="object-position:35% 15%" alt="RNB.FOEMOB posing for a photo with a fan."></li>
+        <li><img src="polaroid-laugh.jpg" width="900" height="726" loading="lazy" style="object-position:48% 15%" alt="RNB.FOEMOB laughing with a fan."></li>
+      </ul>
     </section>
 
     <section class="about">
