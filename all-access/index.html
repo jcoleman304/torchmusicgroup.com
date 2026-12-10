@@ -64,6 +64,13 @@
   .buy .label{font-size:30px}
   .buy .price{font-size:30px;white-space:nowrap}
   .fine{font-size:14.5px;color:var(--ink-soft);margin-top:12px}
+  .vip{background:var(--ink);color:var(--cream);border-radius:14px;padding:20px 22px 18px;margin-top:22px}
+  .vip-top{display:flex;justify-content:space-between;align-items:baseline;font-size:34px;line-height:1;color:var(--cream)}
+  .vip p{margin:10px 0 14px;font-size:16px}
+  .vip .buy{background:var(--cream);color:var(--ink)}
+  .vip .buy:hover{background:#fff}
+  .vip .buy:focus-visible{outline-color:var(--cream)}
+  .vip .fine{color:#b9ae9d;margin:10px 0 0}
 
   /* sections */
   section{padding:44px;border-top:3px solid var(--ink)}
@@ -132,7 +139,7 @@
   TICKET LINK: every button on this page uses the one address below.
   Replace it with the Square payment link when it exists.
 -->
-<script>const TICKET_LINK = "https://square.link/u/h5uh7gJl";</script>
+<script>const TICKET_LINK = "https://square.link/u/h5uh7gJl"; const VIP_LINK = "https://square.link/u/LZinORu6";</script>
 
 <div class="pass">
   <main class="card">
@@ -147,7 +154,7 @@
         <p class="lede">Come kick it with Foe. Play games, grab some food, and catch a live set, a listening session, a live Q&amp;A, and photos with Foe.</p>
 
         <div class="facts">
-          <div><p class="k">When</p><p class="v display">Sunday, Dec 13<br>4 PM to 8 PM</p></div>
+          <div><p class="k">When</p><p class="v display">Sunday, Dec 13<br>5 PM to 8 PM</p></div>
           <div><p class="k">Where</p><p class="v display">Atlanta, GA<br><span class="red">Private location</span></p></div>
         </div>
 
@@ -156,7 +163,16 @@
           <span class="price display">$150</span>
         </a>
         <p class="fine"><b>Afterpay available</b> · 4 interest-free payments of $37.50</p>
-        <p class="fine">21 and over, ID checked at the door. Only 40 passes. The address is emailed to pass holders before the event.</p>
+        <p class="fine">21 and over, ID checked at the door. Only 40 passes in total. The address is emailed to pass holders before the event.</p>
+        <div class="vip">
+          <div class="vip-top"><span class="display">VIP Pass</span><span class="display">$250</span></div>
+          <p>Everything in the All Access Pass, plus the after-hours. When the kickback ends at 8, you stay for one more hour with Foe. Only 10 VIP passes.</p>
+          <a class="buy" data-buy-vip href="#">
+            <span class="label display">Get VIP</span>
+            <span class="price display">$250</span>
+          </a>
+          <p class="fine">Afterpay available · 4 interest-free payments of $62.50</p>
+        </div>
       </div>
     </div>
 
@@ -199,7 +215,7 @@
 
     <section class="closer">
       <h2 class="display">40 passes. One room.</h2>
-      <p>Sunday, December 13 · 4 PM to 8 PM · Atlanta, GA</p>
+      <p>Sunday, December 13 · 5 PM to 8 PM · Atlanta, GA</p>
       <a class="buy" data-buy href="#">
         <span class="label display">Get your pass</span>
         <span class="price display">$150</span>
@@ -227,6 +243,32 @@
       a.querySelector(".label").textContent = "Tickets open soon";
     }
   });
+  document.querySelectorAll("[data-buy-vip]").forEach(function (a) {
+    if (VIP_LINK) { a.href = VIP_LINK; }
+    else {
+      a.addEventListener("click", function (e) { e.preventDefault(); });
+      a.setAttribute("aria-disabled", "true");
+      a.querySelector(".label").textContent = "VIP opens soon";
+    }
+  });
+  // Sold out: the booking server keeps one count across both passes (40 in total).
+  function soldOut(sel) {
+    document.querySelectorAll(sel).forEach(function (a) {
+      a.removeAttribute("href");
+      a.setAttribute("aria-disabled", "true");
+      a.style.pointerEvents = "none";
+      a.style.opacity = ".55";
+      a.querySelector(".label").textContent = "Sold out";
+    });
+  }
+  fetch("https://bookings.torchatl.com/all-access/status", { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (s) {
+      if (!s) return;
+      if (s.sold_out) soldOut("[data-buy], [data-buy-vip]");
+      else if (s.vip_sold_out) document.querySelectorAll(".vip").forEach(function (v) { v.style.display = "none"; });
+    })
+    .catch(function () {});
 </script>
 </body>
 </html>
