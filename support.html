@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support — Torch Music Group</title>
+    <meta name="description" content="Customer support for Torch Music Group and RNB.FOEMOB merch orders, event tickets and bookings: how to reach us, shipping, returns, refunds and payment questions.">
+    <meta property="og:title" content="Customer Support — Torch Music Group">
+    <meta property="og:description" content="Help with merch orders, event tickets and bookings.">
+    <meta property="og:image" content="images/tmg-gold-icon.png">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230A0A0A' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='%23D4AF37' font-family='Georgia'>T</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261208d">
+</head>
+<body>
+
+<div class="loader" id="loader">
+    <img src="images/tmg-torch-mark.png" alt="Loading" class="loader-icon">
+    <span class="loader-text">Loading</span>
+</div>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav id="navbar">
+    <a href="index.html">
+        <img src="images/tmg-torch-mark.png" alt="Torch Music Group" class="nav-logo" id="navLogo">
+    </a>
+    <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="roster.html">Roster</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li class="nav-dropdown">
+            <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Advisory</button>
+            <ul class="nav-submenu">
+                <li><a href="catalog-advisory.html">Catalog Advisory</a></li>
+                <li><a href="artist-services.html">Artist Consulting</a></li>
+            </ul>
+        </li>
+        <li><a href="https://torchatl.com" target="_blank" rel="noopener">Torch ATL</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-socials">
+        <a href="https://www.instagram.com/thetorchgroup/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://x.com/torchmusicgroup" target="_blank" rel="noopener" aria-label="X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l6.5 8L4 20h2l5.5-6.8L16 20h4l-6.8-8.4L20 4h-2l-5.2 6.4L8 4H4z"/></svg>
+        </a>
+    </div>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="about.html" onclick="closeMobile()">About</a>
+    <a href="roster.html" onclick="closeMobile()">Roster</a>
+    <a href="music.html" onclick="closeMobile()">Music</a>
+    <div class="mobile-group">
+        <span class="mobile-group-label">Advisory</span>
+        <a href="catalog-advisory.html" onclick="closeMobile()">Catalog Advisory</a>
+        <a href="artist-services.html" onclick="closeMobile()">Artist Consulting</a>
+    </div>
+    <a href="https://torchatl.com" target="_blank" rel="noopener">Torch ATL</a>
+    <a href="careers.html" onclick="closeMobile()">Careers</a>
+    <a href="faqs.html" onclick="closeMobile()">FAQs</a>
+    <a href="contact.html" onclick="closeMobile()">Contact</a>
+</div>
+
+<section class="section faqs-section">
+    <div class="section-inner">
+        <div class="section-label reveal">Help</div>
+        <h2 class="section-title reveal reveal-delay-1">Customer <span class="gold">Support</span></h2>
+
+        <div class="faq-list">
+            <div class="faq-category reveal">
+                <h3 class="faq-category-title">Contact Us</h3>
+                <div class="faq-answer open" style="max-height:none">
+                    <p>For help with a merch order, an event ticket or a booking, email <a href="mailto:support@torchmusicgroup.com">support@torchmusicgroup.com</a>. Include your order number if you have one, the name and email address used at checkout, and the date of your order. We reply within two business days.</p>
+                </div>
+            </div>
+
+            <div class="faq-category reveal">
+                <h3 class="faq-category-title">Merch Orders &amp; Shipping</h3>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Which merch orders do you support here?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Orders placed in the official RNB.FOEMOB merch store at <a href="https://rnbfoemobmerch.com" target="_blank" rel="noopener">rnbfoemobmerch.com</a>. Torch Music Group runs the store and handles its customer service.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        When will my order ship?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Merch is made to order, so each item is produced after you buy it and then shipped. You get an email with a tracking link as soon as your order ships. Shipping options and costs are shown at checkout.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        How do I track my order?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Use the tracking link in your shipping email. If you have not received a shipping email, or tracking has stopped moving, email <a href="mailto:support@torchmusicgroup.com">support@torchmusicgroup.com</a> with your order number.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Can I change or cancel a merch order?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Email <a href="mailto:support@torchmusicgroup.com">support@torchmusicgroup.com</a> with your order number as soon as you can. Because items are made to order, we can only change the size, the address or cancel before production starts.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        My item arrived damaged, misprinted or wrong. What do I do?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Email <a href="mailto:support@torchmusicgroup.com">support@torchmusicgroup.com</a> with your order number and a photo of the item. We will replace it or refund you.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-category reveal">
+                <h3 class="faq-category-title">Event Tickets</h3>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        I paid but did not get a confirmation email. What should I do?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Confirmations are sent to the email address entered at checkout, usually within a few minutes. Check your spam or promotions folder first. If it is not there, email <a href="mailto:support@torchmusicgroup.com">support@torchmusicgroup.com</a> with the name used at checkout and we will resend it.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        How do I change the name or email on my order?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Email <a href="mailto:support@torchmusicgroup.com">support@torchmusicgroup.com</a> from the address used at checkout and tell us what needs to change. For event passes, the name on the pass must match the ID of the guest attending.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Where do I find the details for my event?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Event details, including anything you need to complete before you attend, are in your confirmation email. Each event page also lists the date, time and entry requirements.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-category reveal">
+                <h3 class="faq-category-title">Returns, Refunds &amp; Cancellations</h3>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        How do I request a return, a refund or a cancellation?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Email <a href="mailto:support@torchmusicgroup.com">support@torchmusicgroup.com</a> with your order number, your name, the email used at checkout and the order date. We review every request and reply within two business days. Approved refunds go back to the original payment method.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        What happens if an event is rescheduled or cancelled?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We email every ticket holder. You can keep your pass for the new date or ask for a full refund.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Can I reschedule a consultation?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. A consultation can be rescheduled once with at least 48 hours&rsquo; notice. Consultation bookings are non-refundable.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-category reveal">
+                <h3 class="faq-category-title">Payments &amp; Afterpay</h3>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        Which payment methods do you accept?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Major credit and debit cards, and Afterpay where it is shown at checkout.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        I paid with Afterpay. Who do I contact?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>For questions about a merch order, a ticket or a refund, contact us at <a href="mailto:support@torchmusicgroup.com">support@torchmusicgroup.com</a>. For questions about your payment schedule or your Afterpay account, contact Afterpay through the Afterpay app or website.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        How do refunds work on an Afterpay order?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>When we approve a refund, we send it back through Afterpay. Afterpay then reduces or cancels your remaining payments and returns anything you have paid beyond the new total.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <img src="images/tmg-torch-mark.png" alt="Torch Music Group" class="footer-logo">
+        </div>
+        <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="about.html">About</a>
+            <a href="roster.html">Roster</a>
+            <a href="music.html">Music</a>
+            <a href="contact.html">Contact</a>
+            <a href="support.html">Support</a>
+        </div>
+        <div class="footer-col">
+            <div class="footer-col-title">Ecosystem</div>
+            <a href="https://torchatl.com" target="_blank" rel="noopener">Torch ATL</a>
+            <a href="catalog-advisory.html">Catalog Advisory</a>
+            <a href="artist-services.html">Artist Consulting</a>
+            <a href="careers.html">Careers</a>
+            <a href="faqs.html">FAQs</a>
+        </div>
+        <div class="footer-col">
+            <div class="footer-col-title">Follow</div>
+            <a href="https://www.instagram.com/thetorchgroup/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://x.com/torchmusicgroup" target="_blank" rel="noopener">Twitter / X</a>
+            <a href="https://www.youtube.com/@TheTorchGroup" target="_blank" rel="noopener">YouTube</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="footer-copy">&copy; 2026 Torch Music Group. All Rights Reserved.</div>
+        <div class="footer-socials">
+            <a href="https://www.instagram.com/thetorchgroup/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+            <a href="https://x.com/torchmusicgroup" target="_blank" rel="noopener" aria-label="Twitter">X</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
